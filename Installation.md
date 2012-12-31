@@ -1,9 +1,12 @@
+Install aws-swf with the node package manager :
 
 ````sh
-$ [sudo] npm install aws-swf -g
+$ [sudo] npm install -g aws-swf
 ````
 
-It is then recommended to call the *swf-set-credentials* command, which will ask you for your AWS credentials, and store them in a config file.
+The -g option should make the [swf-* commands](https://github.com/neyric/aws-swf/wiki/Command-Line-Tools) available from your shell.
+
+It is then recommended to call the [swf-set-credentials](https://github.com/neyric/aws-swf/wiki/swf-set-credentials-command) command, which will ask you for your AWS credentials, and store them in a config file.
 Those credentials will then be used by all others swf-* commands.
 
 ````sh
