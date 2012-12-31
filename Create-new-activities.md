@@ -30,3 +30,17 @@ exports.worker = function(task, config) {
 Write config files into config.js.
 
 They should contains private stuff: credentials, passwords, oauth token, etc...
+
+
+### 4. Write a test (optional)
+
+Usually test.js
+
+
+### 5. Test on SWF
+
+* create a decider which will just perform your task
+* run a swf-activity worker
+* run a swf-decider
+* start your workflow
+
