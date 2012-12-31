@@ -19,3 +19,14 @@ If you don't call set your credentials, you will have to call the commands with 
 ````sh
 $ swf-register --accessKeyId "... your accessKeyId ..." --secretAccessKey "... your secret key id..." ...
 ````
+
+
+## Install activities dependencies
+
+Each activity must provide a package.json file (standard node.js module).
+
+This file usually contains dependencies to other npm packages. You will need to install those dependencies before using the activity.
+
+    $ cd activities/soap
+    $ npm install
+
