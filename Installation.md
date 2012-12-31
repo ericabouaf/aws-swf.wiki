@@ -32,3 +32,12 @@ This file usually contains dependencies to other npm packages. You will need to 
 
 
 TODO: we should provide a script to install npm dependencies recursively in all sub-folders
+
+
+## Activity configuration
+
+Some activities will require to configure credentials to work properly.
+
+The activity needs configuration if a config.example.js file exist in their directory.
+
+In this case, copy config.example.js to config.js, and edit it with your credentials.
