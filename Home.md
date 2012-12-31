@@ -1,4 +1,3 @@
-
 This toolkit provides a collection of [command-line tools](https://github.com/neyric/aws-swf/wiki/Command-Line-Tools) to interact with the Amazon Simple Workflow (SWF) service.
 
 ## Documentation
