@@ -1,7 +1,7 @@
 
-AWS-SWF uses the official Node.js [AWS-SDK](http://aws.amazon.com/documentation/sdkfornodejs/) for the low-level API calls.
+aws-swf uses the official Node.js [aws-sdk](http://aws.amazon.com/documentation/sdkfornodejs/) for the low-level API calls. You can find the full [API reference here](http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/frames.html)
 
-AWS-SWF provide classes to wrap higher-level concepts of the AWS SWF API :
+aws-swf provide classes to wrap higher-level concepts of the AWS SWF API :
 
 * ActivityPoller
 * ActivityTask
