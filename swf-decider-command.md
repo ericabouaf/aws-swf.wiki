@@ -1,4 +1,3 @@
-
 ## swf-decider
 
 Start a decider-poller for AWS SWF.
@@ -45,27 +44,4 @@ Advantages of spawning the decider in a new process :
 
 ### Writing deciders
 
-Here is a list of API methods available on the *decisionTask* passed to the workflow module :
-
-
-Query the state of the workflow :
-
- * just_started : true if no activity has been scheduled yet (workflow just started)
- * completed('step1') : returns true if the activityId 'step1' is completed
- * scheduled('step2') : returns true if the activityId 'step2' has been scheduled (event if it's completed, failed, timedout, ...)
- 
-Respond some decisions :
-
- * schedule('step1', { activityType: 'hello-activity' }) : schedule a new activity task. 'step1' will be used as the activityId. The second parameter can contain any SWF property (timeouts, tasklists, etc...)
- * waiting_for('step1','step2') : respond no decision, but assert that step1 and step2 can eventually finish. If not, throws an exception, which will result in a FailWorkflowExecution.
-
-
-Get the data :
-
- * workflow_input() : returns the string passed as "input" at workflow start
- * results('step1') : returns the result value of activity 'step1'
-
-End workflow executions :
-
- * stop("finished !") : stops the workflow execution (CompleteWorkflowExecution)
- * fail("reason of failure") : stops the workflow execution (FailWorkflowExecution)
+Check the [Writing deciders page](https://github.com/neyric/aws-swf/wiki/Writing-deciders)
