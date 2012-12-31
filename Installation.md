@@ -30,3 +30,5 @@ This file usually contains dependencies to other npm packages. You will need to 
     $ cd activities/soap
     $ npm install
 
+
+TODO: we should provide a script to install npm dependencies recursively in all sub-folders
