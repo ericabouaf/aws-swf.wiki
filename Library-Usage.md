@@ -1,5 +1,7 @@
 
-The aws-swf library provide classes to wrap the common concepts of the AWS SWF API :
+AWS-SWF uses the official Node.js [AWS-SDK](http://aws.amazon.com/documentation/sdkfornodejs/) for the low-level API calls.
+
+AWS-SWF provide classes to wrap higher-level concepts of the AWS SWF API :
 
 * ActivityPoller
 * ActivityTask
