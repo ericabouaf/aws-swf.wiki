@@ -7,6 +7,8 @@ Most of the activities expect parameters to be passed in JSON format
 
 + add dependencies
 
+ * "private": true, because those packages are not meant to be published...
+
 ### 2. create the worker module
 
 ````javascript
@@ -43,4 +45,3 @@ Usually test.js
 * run a swf-activity worker
 * run a swf-decider
 * start your workflow
-
