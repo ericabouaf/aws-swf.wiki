@@ -1,3 +1,15 @@
+## Requirements
+
+Graphviz must be install on your computer.
+
+On MacOs using MacPorts :
+
+    $ sudo port install graphviz
+
+## Config
+
+The path to 'dot' can be configured in cli/swf-decider-graph.js, if it is not in your PATH
+
 ## Usage
 
 ````sh
