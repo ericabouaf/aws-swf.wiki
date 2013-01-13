@@ -45,3 +45,26 @@ Usually test.js
 * run a swf-activity worker
 * run a swf-decider
 * start your workflow
+
+### 6. Activity Deamons
+
+Some activities require a background deamon, which is called by an external process to mark the activity as completed.
+
+Here are the activities which currently use a deamon :
+
+* mturk : poll Amazon Mechanichal Turk for new assignements, and mark the activities as completed
+* WebDriver : runs phantomJS in the background
+* humantask : HTTP server to display the activity in a browser
+
+To start those deamons, use the npm start command :
+
+````sh
+$ cd activities/mturk/
+$ npm start
+````
+You must add the following line to your package.json if your activity requires a deamon :
+
+    "scripts": {"start": "node server.js"}
+
+
+
