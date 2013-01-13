@@ -46,3 +46,24 @@ Some activities will require to configure credentials to work properly.
 The activity needs configuration if a config.example.js file exist in their directory.
 
 In this case, copy config.example.js to config.js, and edit it with your credentials.
+
+
+## Running activity deamons
+
+Some activities require a background deamon, which is called by an external process to mark the activity as completed.
+
+Here are the activities which currently use a deamon :
+
+* mturk : poll Amazon Mechanichal Turk for new assignements, and mark the activities as completed
+* WebDriver : runs phantomJS in the background
+* humantask : HTTP server to display the activity in a browser
+
+To start those deamons, use the npm start command :
+
+````sh
+$ cd activities/mturk/
+$ npm start
+````
+
+
+
