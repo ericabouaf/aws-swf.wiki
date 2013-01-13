@@ -1,4 +1,12 @@
-Install aws-swf with the node package manager :
+Although aws-swf can be installed with npm, it is recommanded to clone the git repository to have access to the activities/ and examples/ directories :
+
+````sh
+$ git clone git://github.com/neyric/aws-swf.git
+$ cd aws-swf
+$ [sudo] npm link
+````
+
+If you want to install aws-swf with the node package manager :
 
 ````sh
 $ [sudo] npm install -g aws-swf
