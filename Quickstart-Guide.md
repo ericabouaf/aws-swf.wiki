@@ -90,3 +90,7 @@ stop({
  * SWF: receives step2 results and schedule a decision task
  * DECIDER: receives the decision task. step2 is completed so we send a CompleteWorkflowExecution through the stop() function
  * SWF: mark the workflow execution as completed
+
+
+
+![hello-workflow](https://raw.github.com/neyric/aws-swf/master/examples/hello-workflow/hello-workflow.js.png "hello-workflow")
