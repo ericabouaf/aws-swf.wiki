@@ -1,4 +1,3 @@
-
 This small tutorial will use the examples in the *examples/* directory.
 
 ### Step1: register all components
@@ -9,10 +8,10 @@ First we need to register a domain :
 $ swf-register -k domain aws-swf-test-domain
 ````
 
-We then register all workflows from examples/workflows :
+We then register all workflows from examples/:
 
 ````sh
-$ cd examples/workflows
+$ cd examples/
 $ swf-register
 ````
 
@@ -29,7 +28,7 @@ $ swf-register
 Launch a decider Poller:
 
 ````sh
-$ cd examples/workflows
+$ cd examples/
 $ swf-decider
 ````
 
@@ -53,24 +52,28 @@ $ swf-start hello-workflow "{\"a\":4,\"b\":6}"
 First, let's have a look at the first decider example :
 
 ````javascript
+
 // step1 -> step2 -> terminate
 
-if (just_started) {
+schedule({
+    name: 'step1',
+    activity: 'hello-activity'
+});
 
-    schedule('step1', {
-        activityType: 'hello-activity',
-        input: {}
-    });
 
-} else if (completed('step1') && !scheduled('step2')) {
+schedule({
+    name: 'step2',
+    after: 'step1',
+    activity: 'echo',
+    input: results('step1')
+});
 
-    schedule('step2', {
-        activityType: 'echo',
-        input: results('step1')
-    });
-} else if (completed('step2')) {
-    stop("finished !");
-}
+
+stop({
+    after: 'step2',
+    result: "finished !"
+});
+
 ````
 
 #### What happened ?
