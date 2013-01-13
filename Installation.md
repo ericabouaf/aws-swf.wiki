@@ -39,9 +39,6 @@ This file usually contains dependencies to other npm packages. You will need to 
     $ npm install
 
 
-TODO: we should provide a script to install npm dependencies recursively in all sub-folders
-
-
 ## Activity configuration
 
 Some activities will require to configure credentials to work properly.
