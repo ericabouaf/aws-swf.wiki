@@ -21,6 +21,8 @@ Query the state of the workflow :
 Respond some decisions :
 
  * schedule({name: 'step1', activity: 'hello-activity' }) : schedule a new activity task. 'step1' will be used as the activityId. The second parameter can contain any SWF property (timeouts, tasklists, etc...)
+   * `name` is required
+   * `activity` can be String or an Object.  Object example: `activity: { name: 'myName', version: '1.0.0' }`
  * waiting_for('step1','step2') : respond no decision, but assert that step1 and step2 can eventually finish. If not, throws an exception, which will result in a FailWorkflowExecution.
  * start_childworkflow: TODO
  * start_timer: TODO
