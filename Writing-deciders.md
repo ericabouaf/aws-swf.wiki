@@ -16,7 +16,7 @@ Query the state of the workflow :
 
  * just_started() : returns true if no activity has been scheduled yet (workflow just started)
  * completed('step1') : returns true if the activityId 'step1' is completed
- * scheduled('step2') : returns true if the activityId 'step2' has been scheduled (event if it's completed, failed, timedout, ...)
+ * scheduled('step2') : returns true if the activityId 'step2' has been scheduled (even if it's completed, failed, timedout, ...)
  
 Respond some decisions :
 
